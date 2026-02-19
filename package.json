@@ -1,0 +1,16 @@
+{
+  "name": "carecompassnow",
+  "version": "1.0.0",
+  "description": "Marketplace connecting disabled people with service providers",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "install:all": "npm install && npm install --prefix server && npm install --prefix client",
+    "migrate": "node server/db/migrate.js"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
